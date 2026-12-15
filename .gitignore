@@ -1,0 +1,35 @@
+# Secrets & local data
+backend/.env
+frontend/.env
+backend/DEPLOY-ENV-COPYPASTE.txt
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/data/import_staging/*
+!backend/data/import_staging/.gitkeep
+*.db
+*.sqlite3
+
+# Python
+backend/venv/
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.log
+.env.local
+.env.*.local
+# SEO — volle Keyword-Listen lokal generieren (intern, nicht im Frontend)
+docs/seo/keywords.csv
+docs/seo/keywords-top5000.csv
+frontend/public/seo/keywords.csv
+frontend/public/seo/keywords.json

@@ -1,0 +1,15 @@
+# Supabase CLI – Projekt verknüpfen:
+#   npm i -g supabase
+#   supabase login
+#   supabase link --project-ref your-project-ref
+#
+# Schema-Migrationen für die App laufen über Alembic im backend/ Ordner.
+
+project_id = "your-project-ref"
+
+[api]
+enabled = true
+
+[db]
+port = 54322
+major_version = 15

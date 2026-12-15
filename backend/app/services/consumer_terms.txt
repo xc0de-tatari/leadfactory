@@ -1,0 +1,25 @@
+Vertragspartner ist Muster GmbH, Musterstraße 1, 12345 Musterstadt, hello@example.com, Telefon +49 000 0000000.
+
+Der Datenbank-Shop richtet sich auch an Verbraucher. Angeboten wird eine digitale CSV-Datei mit den vor der Zahlung angezeigten Filtern, Merkmalen und der angegebenen Datensatzanzahl. Alle Shop-Preise sind Gesamtpreise in Euro einschließlich anfallender Umsatzsteuer. Es fallen keine Versandkosten an. Der einmalige Datenbankkauf ist kein Abonnement.
+
+Die verbindliche Zahlung erfolgt im Stripe-Checkout. Die Bereitstellung erfolgt nach bestätigter Zahlung per Download-Link. Der Link ist 30 Tage gültig; speichern Sie die Datei innerhalb dieser Frist. Zur Nutzung ist eine Software erforderlich, die CSV-Dateien öffnen kann. Die gesetzlichen Rechte bei Mängeln bleiben unberührt.
+
+Der Kauf von Kontaktdaten stellt keine Einwilligung der aufgeführten Personen in Werbe-E-Mails dar. Die rechtliche Zulässigkeit der konkreten Verwendung ist gesondert zu prüfen.
+
+Widerrufsbelehrung für Verbraucher: Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses.
+
+Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (Muster GmbH, Musterstraße 1, 12345 Musterstadt, hello@example.com, Telefon +49 000 0000000) mittels einer eindeutigen Erklärung (z. B. eines mit der Post versandten Briefs oder einer E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das nachstehende Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist. Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung vor Ablauf der Widerrufsfrist absenden.
+
+Folgen des Widerrufs: Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferkosten (mit Ausnahme zusätzlicher Kosten durch eine von Ihnen gewählte andere als die günstigste angebotene Standardlieferung), unverzüglich und spätestens binnen vierzehn Tagen ab Eingang Ihres Widerrufs zurückzuzahlen. Wir verwenden dasselbe Zahlungsmittel wie bei der ursprünglichen Transaktion, sofern mit Ihnen nichts anderes ausdrücklich vereinbart wurde. Es werden Ihnen wegen dieser Rückzahlung keine Entgelte berechnet.
+
+Bei entgeltlichen digitalen Inhalten, die nicht auf einem körperlichen Datenträger geliefert werden, erlischt das Widerrufsrecht mit Beginn der Vertragserfüllung nur, wenn Sie zuvor ausdrücklich dem Beginn vor Ablauf der Widerrufsfrist zugestimmt, Ihre Kenntnis vom Verlust des Widerrufsrechts bestätigt haben und Ihnen eine Vertragsbestätigung gemäß § 312f BGB zur Verfügung gestellt wurde.
+
+Muster-Widerrufsformular (nur ausfüllen und zurücksenden, wenn Sie widerrufen möchten):
+An Muster GmbH, Musterstraße 1, 12345 Musterstadt, hello@example.com
+Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*) / die Erbringung der folgenden Dienstleistung (*):
+Bestellt am (*) / erhalten am (*):
+Name des/der Verbraucher(s):
+Anschrift des/der Verbraucher(s):
+Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier):
+Datum:
+(*) Unzutreffendes streichen.

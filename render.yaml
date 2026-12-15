@@ -1,0 +1,79 @@
+# Backend auf Render (Playwright + FastAPI)
+# Dashboard → New → Blueprint → dieses Repo
+# Secrets: Render UI setzen oder „sync: false“ beim ersten Blueprint-Deploy eintragen
+services:
+  - type: web
+    name: lead-factory-api
+    runtime: python
+    rootDir: backend
+    # Kein alembic im Build (spart RAM/ Zeit) — Migrationen in scripts/render_start.sh vor Uvicorn
+    buildCommand: pip install --no-cache-dir -r requirements.txt && playwright install chromium
+    startCommand: bash scripts/render_start.sh
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: SUPABASE_URL
+        value: https://your-project-ref.supabase.co
+      - key: DEFAULT_TENANT_SLUG
+        value: demo
+      - key: SHOP_CATALOG_TENANT_SLUG
+        value: demo-shop
+      - key: DEPLOY_ENV
+        value: production
+      - key: APP_PUBLIC_URL
+        value: https://leadfactory.example
+      - key: TENANT_AUTH_MODE
+        value: jwt
+      # Migrationen laufen im buildCommand (siehe oben). Startup nur noch DB-Connect, kein Alembic.
+      - key: RUN_MIGRATIONS_ON_STARTUP
+        value: "false"
+      - key: WEB_CONCURRENCY
+        value: "1"
+      - key: REQUEST_DELAY_MS
+        value: "500"
+      - key: MAX_CONCURRENT_REQUESTS
+        value: "5"
+      - key: PLAYWRIGHT_ENABLED
+        value: "true"
+      - key: EMAIL_DISPATCH_MODE
+        value: resend
+      - key: EMAIL_DISPATCHER_ENABLED
+        value: "true"
+      - key: EMAIL_DISPATCHER_INTERVAL_SEC
+        value: "30"
+      - key: OUTREACH_MAX_SENDER_DAILY_LIMIT
+        value: "150"
+      - key: OUTREACH_DEFAULT_SENDER_DAILY_LIMIT
+        value: "80"
+      - key: OUTREACH_MAX_CAMPAIGN_PER_DAY
+        value: "500"
+      - key: OPENAI_MODEL
+        value: gpt-5-mini
+      - key: OPENAI_MODEL_FALLBACK
+        value: gpt-4o-mini
+      # ─── Geheim / aus backend/.env kopieren ───
+      - key: DATABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: GOOGLE_PLACES_API_KEY
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: RESEND_WEBHOOK_SECRET
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
+      - key: STRIPE_PRODUCT_STARTER
+        sync: false
+      - key: STRIPE_PRODUCT_GROWTH
+        sync: false
+      - key: STRIPE_PRODUCT_AGENCY
+        sync: false

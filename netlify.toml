@@ -1,0 +1,39 @@
+# Netlify: nur das React-Frontend (API läuft separat auf Render/Railway/Fly)
+[build]
+  base = "frontend"
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+  VITE_APP_URL = "https://leadfactory.example"
+  VITE_AUTH_MODE = "jwt"
+  VITE_API_BASE_URL = "https://lead-factory.onrender.com"
+  VITE_TENANT_SLUG = "demo"
+  VITE_SUPABASE_URL = "https://your-project-ref.supabase.co"
+  # Supabase-Anon-Key: nur in Netlify UI setzen (öffentlicher Client-Key, landet im JS-Bundle).
+  # Secrets-Scan sonst Fail — Anon-Key ist bei Supabase absichtlich im Frontend.
+  SECRETS_SCAN_OMIT_KEYS = "VITE_SUPABASE_ANON_KEY"
+
+# SPA: alle Routen → index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Purchase links and auth callbacks can contain bearer credentials in the URL.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Referrer-Policy = "no-referrer"
+    X-Content-Type-Options = "nosniff"
+
+[[headers]]
+  for = "/datenbank/erfolg"
+  [headers.values]
+    Cache-Control = "private, no-store"
+
+[[headers]]
+  for = "/app"
+  [headers.values]
+    Cache-Control = "private, no-store"

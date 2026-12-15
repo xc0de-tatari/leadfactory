@@ -1,0 +1,576 @@
+{
+  "overview": {
+    "title": "Wissen für B2B in Deutschland",
+    "intro": "Guides, Brancheneinordnungen und Praxiswissen — geschrieben für Vertrieb, Marketing und Geschäftsführung.",
+    "hubs": [
+      {
+        "slug": "branchen",
+        "title": "Branchen & Märkte",
+        "desc": "Einordnung nach Wirtschaftszweigen"
+      },
+      {
+        "slug": "regionen",
+        "title": "Regionen & Standorte",
+        "desc": "Metropolen und Bundesländer"
+      },
+      {
+        "slug": "loesungen",
+        "title": "Arbeitsweise & Tools",
+        "desc": "Daten, Outreach, Vertrieb"
+      },
+      {
+        "slug": "ratgeber",
+        "title": "Guides & Methoden",
+        "desc": "Neukundengewinnung in der Praxis"
+      }
+    ],
+    "featured": [
+      {
+        "slug": "firmenadressen-kaufen",
+        "title": "Adresslisten beschaffen — sinnvoll einsetzen",
+        "teaser": "Firmenadressen sind der Startpunkt jeder B2B-Kampagne — entscheidend sind Aktualität, Filter und Rechtsrahmen. Im Shop konfigurierst du…",
+        "tag": "Praxis"
+      },
+      {
+        "slug": "firmendatenbank-deutschland",
+        "title": "Firmendaten als Basis für B2B",
+        "teaser": "Firmenadressen sind der Startpunkt jeder B2B-Kampagne — entscheidend sind Aktualität, Filter und Rechtsrahmen. Im Shop konfigurierst du…",
+        "tag": "Praxis"
+      },
+      {
+        "slug": "e-mail-marketing-b2b",
+        "title": "Outreach per E-Mail im B2B",
+        "teaser": "B2B-E-Mail lebt von der richtigen Zielgruppe und einem sauberen Versandprozess. LeadFactory verbindet Listenbeschaffung, Sequenzen und…",
+        "tag": "Praxis"
+      },
+      {
+        "slug": "google-business-leads",
+        "title": "Systematische Firmensuche",
+        "teaser": "Google Business ist oft der schnellste Einstieg in regionale Firmenrecherche — wenn die Ergebnisse angereichert und bewertet werden…",
+        "tag": "Praxis"
+      }
+    ]
+  },
+  "branchen": {
+    "title": "Branchen & Märkte",
+    "kicker": "Branchen",
+    "intro": "Jede Branche tickt anders — regional, saisonal, in der Ansprache. Hier findest du Einordnungen und Guides, keine Adresskataloge.",
+    "featured": [
+      {
+        "slug": "abbruch-firmenliste-kaufen",
+        "title": "Neukunden in Abbruch: Was Vertrieb wissen sollte",
+        "teaser": "Wer im Segment Abbruch neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert strukturierte…",
+        "tag": "Branche"
+      },
+      {
+        "slug": "alarmanlagen-firmenliste-kaufen",
+        "title": "Guide: Alarmanlagen strukturiert ansprechen",
+        "teaser": "Wer im Segment Alarmanlagen neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert…",
+        "tag": "Branche"
+      },
+      {
+        "slug": "altenpflege-firmenliste-kaufen",
+        "title": "Altenpflege — Erreichbarkeit im Mittelstand",
+        "teaser": "Wer im Segment Altenpflege neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert…",
+        "tag": "Branche"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Handwerk & Bau",
+        "intro": "Meisterbetriebe sind regional verankert. Wer hier Neukunden gewinnt, braucht passende Listen und einen respektvollen Erstkontakt — nicht Massenmail.",
+        "articles": [
+          {
+            "slug": "handwerk-firmenliste-kaufen",
+            "title": "Handwerk — Erreichbarkeit im Mittelstand",
+            "teaser": "Wer im Segment Handwerk neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert strukturierte…",
+            "tag": "Branche"
+          },
+          {
+            "slug": "elektriker-firmenliste-kaufen",
+            "title": "B2B-Potenzial in der Branche Elektriker",
+            "teaser": "Wer im Segment Elektriker neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert…",
+            "tag": "Branche"
+          }
+        ]
+      },
+      {
+        "title": "IT & Digital",
+        "intro": "Softwarehäuser, Systemintegratoren und SaaS-Anbieter — der IT-Markt verlangt präzise Segmentierung und technisch versierte Ansprache.",
+        "articles": [
+          {
+            "slug": "software-firmenliste-kaufen",
+            "title": "Neukunden in Software: Was Vertrieb wissen sollte",
+            "teaser": "Wer im Segment Software neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert strukturierte…",
+            "tag": "Branche"
+          },
+          {
+            "slug": "softwareentwicklung-firmenliste-kaufen",
+            "title": "Guide: Softwareentwicklung strukturiert ansprechen",
+            "teaser": "Wer im Segment Softwareentwicklung neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert…",
+            "tag": "Branche"
+          }
+        ]
+      },
+      {
+        "title": "Marketing & Medien",
+        "intro": "Agenturen kennen Outreach — trotzdem fehlt oft eine saubere Datenbasis für eigene Neukundenprojekte und Kundenkampagnen.",
+        "articles": [
+          {
+            "slug": "marketing-firmenliste-kaufen",
+            "title": "Neukunden in Marketing: Was Vertrieb wissen sollte",
+            "teaser": "Wer im Segment Marketing neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert strukturierte…",
+            "tag": "Branche"
+          },
+          {
+            "slug": "werbeagentur-firmenliste-kaufen",
+            "title": "Neukunden in Werbeagentur: Was Vertrieb wissen sollte",
+            "teaser": "Wer im Segment Werbeagentur neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert…",
+            "tag": "Branche"
+          }
+        ]
+      },
+      {
+        "title": "Beratung & Recht",
+        "intro": "Berater und Kanzleien sind anspruchsvolle Zielgruppen. Qualität und Relevanz schlagen Volumen bei jedem Erstkontakt.",
+        "articles": [
+          {
+            "slug": "unternehmensberatung-firmenliste-kaufen",
+            "title": "Unternehmensberatung — Erreichbarkeit im Mittelstand",
+            "teaser": "Wer im Segment Unternehmensberatung neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert…",
+            "tag": "Branche"
+          },
+          {
+            "slug": "managementberatung-firmenliste-kaufen",
+            "title": "Guide: Managementberatung strukturiert ansprechen",
+            "teaser": "Wer im Segment Managementberatung neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert…",
+            "tag": "Branche"
+          }
+        ]
+      },
+      {
+        "title": "Finanz & Versicherung",
+        "intro": "Regulierte Branchen, klare Ansprechpartner, lange Entscheidungswege — Vertrieb braucht Struktur und aktuelle Firmendaten.",
+        "articles": [
+          {
+            "slug": "bank-firmenliste-kaufen",
+            "title": "Der Bank-Markt im Überblick",
+            "teaser": "Wer im Segment Bank neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert strukturierte…",
+            "tag": "Branche"
+          },
+          {
+            "slug": "finanzdienstleister-firmenliste-kaufen",
+            "title": "Finanzdienstleister — Erreichbarkeit im Mittelstand",
+            "teaser": "Wer im Segment Finanzdienstleister neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert…",
+            "tag": "Branche"
+          }
+        ]
+      },
+      {
+        "title": "Gesundheit & Pflege",
+        "intro": "Praxen, Kliniken und Pflegedienste — heterogen und regional. Wer pauschal wirbt, verliert gegen gezielte Ansprache.",
+        "articles": [
+          {
+            "slug": "arzt-firmenliste-kaufen",
+            "title": "Arzt — Erreichbarkeit im Mittelstand",
+            "teaser": "Wer im Segment Arzt neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert strukturierte…",
+            "tag": "Branche"
+          },
+          {
+            "slug": "zahnarzt-firmenliste-kaufen",
+            "title": "Der Zahnarzt-Markt im Überblick",
+            "teaser": "Wer im Segment Zahnarzt neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert strukturierte…",
+            "tag": "Branche"
+          }
+        ]
+      },
+      {
+        "title": "Industrie & Produktion",
+        "intro": "Produzierende Unternehmen und Zulieferer bilden das Rückgrat des deutschen Exports — oft schwer per Kaltakquise erreichbar ohne Recherche.",
+        "articles": [
+          {
+            "slug": "produktion-firmenliste-kaufen",
+            "title": "Produktion — Erreichbarkeit im Mittelstand",
+            "teaser": "Wer im Segment Produktion neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert…",
+            "tag": "Branche"
+          },
+          {
+            "slug": "fertigung-firmenliste-kaufen",
+            "title": "B2B-Potenzial in der Branche Fertigung",
+            "teaser": "Wer im Segment Fertigung neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert strukturierte…",
+            "tag": "Branche"
+          }
+        ]
+      },
+      {
+        "title": "Handel & Gastronomie",
+        "intro": "Einzelhandel, Großhandel und Gastro leben von Lokalität und schnellen Entscheidungen — wenn der Kontakt passt.",
+        "articles": [
+          {
+            "slug": "einzelhandel-firmenliste-kaufen",
+            "title": "Einzelhandel — Erreichbarkeit im Mittelstand",
+            "teaser": "Wer im Segment Einzelhandel neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert…",
+            "tag": "Branche"
+          },
+          {
+            "slug": "grosshandel-firmenliste-kaufen",
+            "title": "B2B-Potenzial in der Branche Großhandel",
+            "teaser": "Wer im Segment Großhandel neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert…",
+            "tag": "Branche"
+          }
+        ]
+      }
+    ]
+  },
+  "regionen": {
+    "title": "Regionen & Standorte",
+    "kicker": "Regionen",
+    "intro": "Deutschland ist föderal und branchenstark. Wer regional verkauft, braucht lokales Verständnis — nicht nur PLZ-Filter.",
+    "featured": [
+      {
+        "slug": "firmenadressen-baden-wuerttemberg-kaufen",
+        "title": "Regionaler Vertrieb: Baden-Württemberg",
+        "teaser": "Regionaler B2B-Vertrieb in Baden-Württemberg verlangt aktuelle Firmendaten und klare Filter — nicht generische Deutschland-Listen…",
+        "tag": "Region"
+      },
+      {
+        "slug": "firmenadressen-bayern-kaufen",
+        "title": "Regionaler Vertrieb: Bayern",
+        "teaser": "Regionaler B2B-Vertrieb in Bayern verlangt aktuelle Firmendaten und klare Filter — nicht generische Deutschland-Listen. LeadFactory…",
+        "tag": "Region"
+      },
+      {
+        "slug": "firmenadressen-berlin-kaufen",
+        "title": "B2B-Landschaft in Berlin",
+        "teaser": "Regionaler B2B-Vertrieb in Berlin verlangt aktuelle Firmendaten und klare Filter — nicht generische Deutschland-Listen. LeadFactory…",
+        "tag": "Region"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Metropolen",
+        "intro": "Großstädte konzentrieren Konzerne, Mittelstand und Dienstleister — jede Metropole hat eigene Schwerpunkte.",
+        "articles": [
+          {
+            "slug": "firmenadressen-berlin",
+            "title": "Unternehmen in Berlin",
+            "teaser": "B2B-Kontakte in Berlin gezielt aufzubauen, spart Recherchezeit und erhöht die Relevanz im Erstgespräch. LeadFactory liefert Listen…",
+            "tag": "Region"
+          },
+          {
+            "slug": "firmenadressen-duesseldorf",
+            "title": "Unternehmen in Düsseldorf",
+            "teaser": "B2B-Kontakte in Düsseldorf gezielt aufzubauen, spart Recherchezeit und erhöht die Relevanz im Erstgespräch. LeadFactory liefert Listen…",
+            "tag": "Region"
+          },
+          {
+            "slug": "firmenadressen-frankfurt-am-main",
+            "title": "Unternehmen in Frankfurt am Main",
+            "teaser": "B2B-Kontakte in Frankfurt am Main gezielt aufzubauen, spart Recherchezeit und erhöht die Relevanz im Erstgespräch. LeadFactory liefert…",
+            "tag": "Region"
+          },
+          {
+            "slug": "firmenadressen-hamburg",
+            "title": "Unternehmen in Hamburg",
+            "teaser": "B2B-Kontakte in Hamburg gezielt aufzubauen, spart Recherchezeit und erhöht die Relevanz im Erstgespräch. LeadFactory liefert Listen…",
+            "tag": "Region"
+          }
+        ]
+      },
+      {
+        "title": "Baden-Württemberg",
+        "intro": "Regionaler B2B-Vertrieb in Baden-Württemberg — Strukturen, Cluster und Erreichbarkeit.",
+        "articles": [
+          {
+            "slug": "firmenadressen-baden-wuerttemberg-kaufen",
+            "title": "Regionaler Vertrieb: Baden-Württemberg",
+            "teaser": "Regionaler B2B-Vertrieb in Baden-Württemberg verlangt aktuelle Firmendaten und klare Filter — nicht generische Deutschland-Listen…",
+            "tag": "Region"
+          }
+        ]
+      },
+      {
+        "title": "Bayern",
+        "intro": "Regionaler B2B-Vertrieb in Bayern — Strukturen, Cluster und Erreichbarkeit.",
+        "articles": [
+          {
+            "slug": "firmenadressen-bayern-kaufen",
+            "title": "Regionaler Vertrieb: Bayern",
+            "teaser": "Regionaler B2B-Vertrieb in Bayern verlangt aktuelle Firmendaten und klare Filter — nicht generische Deutschland-Listen. LeadFactory…",
+            "tag": "Region"
+          }
+        ]
+      },
+      {
+        "title": "Berlin",
+        "intro": "Regionaler B2B-Vertrieb in Berlin — Strukturen, Cluster und Erreichbarkeit.",
+        "articles": [
+          {
+            "slug": "firmenadressen-berlin-kaufen",
+            "title": "B2B-Landschaft in Berlin",
+            "teaser": "Regionaler B2B-Vertrieb in Berlin verlangt aktuelle Firmendaten und klare Filter — nicht generische Deutschland-Listen. LeadFactory…",
+            "tag": "Region"
+          }
+        ]
+      },
+      {
+        "title": "Brandenburg",
+        "intro": "Regionaler B2B-Vertrieb in Brandenburg — Strukturen, Cluster und Erreichbarkeit.",
+        "articles": [
+          {
+            "slug": "firmenadressen-brandenburg-kaufen",
+            "title": "Regionaler Vertrieb: Brandenburg",
+            "teaser": "Regionaler B2B-Vertrieb in Brandenburg verlangt aktuelle Firmendaten und klare Filter — nicht generische Deutschland-Listen. LeadFactory…",
+            "tag": "Region"
+          }
+        ]
+      },
+      {
+        "title": "Bremen",
+        "intro": "Regionaler B2B-Vertrieb in Bremen — Strukturen, Cluster und Erreichbarkeit.",
+        "articles": [
+          {
+            "slug": "firmenadressen-bremen-kaufen",
+            "title": "Wirtschaftsstandort Bremen",
+            "teaser": "Regionaler B2B-Vertrieb in Bremen verlangt aktuelle Firmendaten und klare Filter — nicht generische Deutschland-Listen. LeadFactory…",
+            "tag": "Region"
+          }
+        ]
+      },
+      {
+        "title": "Hamburg",
+        "intro": "Regionaler B2B-Vertrieb in Hamburg — Strukturen, Cluster und Erreichbarkeit.",
+        "articles": [
+          {
+            "slug": "firmenadressen-hamburg-kaufen",
+            "title": "Regionaler Vertrieb: Hamburg",
+            "teaser": "Regionaler B2B-Vertrieb in Hamburg verlangt aktuelle Firmendaten und klare Filter — nicht generische Deutschland-Listen. LeadFactory…",
+            "tag": "Region"
+          }
+        ]
+      },
+      {
+        "title": "Hessen",
+        "intro": "Regionaler B2B-Vertrieb in Hessen — Strukturen, Cluster und Erreichbarkeit.",
+        "articles": [
+          {
+            "slug": "firmenadressen-hessen-kaufen",
+            "title": "Regionaler Vertrieb: Hessen",
+            "teaser": "Regionaler B2B-Vertrieb in Hessen verlangt aktuelle Firmendaten und klare Filter — nicht generische Deutschland-Listen. LeadFactory…",
+            "tag": "Region"
+          }
+        ]
+      },
+      {
+        "title": "Mecklenburg-Vorpommern",
+        "intro": "Regionaler B2B-Vertrieb in Mecklenburg-Vorpommern — Strukturen, Cluster und Erreichbarkeit.",
+        "articles": [
+          {
+            "slug": "firmenadressen-mecklenburg-vorpommern-kaufen",
+            "title": "B2B-Landschaft in Mecklenburg-Vorpommern",
+            "teaser": "Regionaler B2B-Vertrieb in Mecklenburg-Vorpommern verlangt aktuelle Firmendaten und klare Filter — nicht generische Deutschland-Listen…",
+            "tag": "Region"
+          }
+        ]
+      },
+      {
+        "title": "Niedersachsen",
+        "intro": "Regionaler B2B-Vertrieb in Niedersachsen — Strukturen, Cluster und Erreichbarkeit.",
+        "articles": [
+          {
+            "slug": "firmenadressen-niedersachsen-kaufen",
+            "title": "Wirtschaftsstandort Niedersachsen",
+            "teaser": "Regionaler B2B-Vertrieb in Niedersachsen verlangt aktuelle Firmendaten und klare Filter — nicht generische Deutschland-Listen. LeadFactory…",
+            "tag": "Region"
+          }
+        ]
+      }
+    ]
+  },
+  "loesungen": {
+    "title": "Arbeitsweise & Tools",
+    "kicker": "Lösungen",
+    "intro": "Von der Firmensuche bis zur Sequenz — wie Teams in Deutschland planbar Neukunden gewinnen, ohne Tool-Chaos.",
+    "featured": [
+      {
+        "slug": "firmenadressen-kaufen",
+        "title": "Adresslisten beschaffen — sinnvoll einsetzen",
+        "teaser": "Firmenadressen sind der Startpunkt jeder B2B-Kampagne — entscheidend sind Aktualität, Filter und Rechtsrahmen. Im Shop konfigurierst du…",
+        "tag": "Praxis"
+      },
+      {
+        "slug": "firmendatenbank-deutschland",
+        "title": "Firmendaten als Basis für B2B",
+        "teaser": "Firmenadressen sind der Startpunkt jeder B2B-Kampagne — entscheidend sind Aktualität, Filter und Rechtsrahmen. Im Shop konfigurierst du…",
+        "tag": "Praxis"
+      },
+      {
+        "slug": "e-mail-marketing-b2b",
+        "title": "Outreach per E-Mail im B2B",
+        "teaser": "B2B-E-Mail lebt von der richtigen Zielgruppe und einem sauberen Versandprozess. LeadFactory verbindet Listenbeschaffung, Sequenzen und…",
+        "tag": "Praxis"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Datenbank & Adressen",
+        "intro": "Bevor Vertrieb anruft oder Marketing mailt, steht die Frage nach Qualität und Herkunft der Firmendaten. Hier geht es um Beschaffung, Formate und sinnvolle Nutzung.",
+        "articles": [
+          {
+            "slug": "firmenadressen-kaufen",
+            "title": "Adresslisten beschaffen — sinnvoll einsetzen",
+            "teaser": "Firmenadressen sind der Startpunkt jeder B2B-Kampagne — entscheidend sind Aktualität, Filter und Rechtsrahmen. Im Shop konfigurierst du…",
+            "tag": "Praxis"
+          },
+          {
+            "slug": "firmendatenbank-deutschland",
+            "title": "Firmendaten als Basis für B2B",
+            "teaser": "Firmenadressen sind der Startpunkt jeder B2B-Kampagne — entscheidend sind Aktualität, Filter und Rechtsrahmen. Im Shop konfigurierst du…",
+            "tag": "Praxis"
+          }
+        ]
+      },
+      {
+        "title": "E-Mail & Outreach",
+        "intro": "Seriöses B2B-Outreach lebt von Zielgruppe, Timing und Follow-up — nicht von generischen Massenversänden.",
+        "articles": [
+          {
+            "slug": "e-mail-marketing-b2b",
+            "title": "Outreach per E-Mail im B2B",
+            "teaser": "B2B-E-Mail lebt von der richtigen Zielgruppe und einem sauberen Versandprozess. LeadFactory verbindet Listenbeschaffung, Sequenzen und…",
+            "tag": "Praxis"
+          },
+          {
+            "slug": "cold-email-deutschland",
+            "title": "Cold E-Mail: Seriös und messbar",
+            "teaser": "Cold E-Mail im B2B funktioniert mit Relevanz, nicht mit Masse. LeadFactory kombiniert Zielgruppenbeschaffung, Sequenz-Tool und…",
+            "tag": "Praxis"
+          }
+        ]
+      },
+      {
+        "title": "Discover & Recherche",
+        "intro": "Google Business und Impressum sind oft der schnellste Weg zu Firmen, die in klassischen Listen fehlen — wenn man systematisch vorgeht.",
+        "articles": [
+          {
+            "slug": "google-business-leads",
+            "title": "Systematische Firmensuche",
+            "teaser": "Google Business ist oft der schnellste Einstieg in regionale Firmenrecherche — wenn die Ergebnisse angereichert und bewertet werden…",
+            "tag": "Praxis"
+          },
+          {
+            "slug": "google-maps-leads",
+            "title": "Firmenrecherche über Maps",
+            "teaser": "Google Business ist oft der schnellste Einstieg in regionale Firmenrecherche — wenn die Ergebnisse angereichert und bewertet werden…",
+            "tag": "Praxis"
+          }
+        ]
+      },
+      {
+        "title": "Vertrieb & Automatisierung",
+        "intro": "Pipeline, Historie und KI-Assistenz entlasten Teams — damit mehr Zeit für Gespräche und Abschlüsse bleibt.",
+        "articles": [
+          {
+            "slug": "lead-generation-software-deutschland",
+            "title": "Vertrieb modern aufstellen",
+            "teaser": "Wer im B2B skaliert, kombiniert Recherche, Qualifizierung und Follow-up — nicht isolierte Tools. LeadFactory vereint Discover, Listen…",
+            "tag": "Leitfaden"
+          },
+          {
+            "slug": "ki-lead-generation",
+            "title": "KI entlastet — Vertrieb entscheidet",
+            "teaser": "Erreichbarkeit schlägt Masse: weniger, aber passende Firmenkontakte liefern mehr Termine als ungefilterte Adressberge. LeadFactory ist…",
+            "tag": "Leitfaden"
+          }
+        ]
+      }
+    ]
+  },
+  "ratgeber": {
+    "title": "Guides & Methoden",
+    "kicker": "Ratgeber",
+    "intro": "Praxisnahe Texte für Geschäftsführung, Vertrieb und Marketing — ohne Buzzwords, mit klarem Fokus auf Umsetzung.",
+    "featured": [
+      {
+        "slug": "wie-finde-ich-abbruch-kunden",
+        "title": "Der Abbruch-Markt im Überblick",
+        "teaser": "Neukunden in Abbruch zu gewinnen braucht mehr als eine Adressdatei: klares Profil, priorisierte Liste, durchdachter Erstkontakt…",
+        "tag": "Ratgeber"
+      },
+      {
+        "slug": "wie-finde-ich-alarmanlagen-kunden",
+        "title": "Der Alarmanlagen-Markt im Überblick",
+        "teaser": "Neukunden in Alarmanlagen zu gewinnen braucht mehr als eine Adressdatei: klares Profil, priorisierte Liste, durchdachter Erstkontakt…",
+        "tag": "Ratgeber"
+      },
+      {
+        "slug": "wie-finde-ich-altenpflege-kunden",
+        "title": "Der Altenpflege-Markt im Überblick",
+        "teaser": "Neukunden in Altenpflege zu gewinnen braucht mehr als eine Adressdatei: klares Profil, priorisierte Liste, durchdachter Erstkontakt…",
+        "tag": "Ratgeber"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Methoden & Einstieg",
+        "intro": "Wie du Zielgruppen findest, priorisierst und professionell ansprichst.",
+        "articles": [
+          {
+            "slug": "wie-finde-ich-abbruch-kunden",
+            "title": "Der Abbruch-Markt im Überblick",
+            "teaser": "Neukunden in Abbruch zu gewinnen braucht mehr als eine Adressdatei: klares Profil, priorisierte Liste, durchdachter Erstkontakt…",
+            "tag": "Ratgeber"
+          },
+          {
+            "slug": "wie-finde-ich-alarmanlagen-kunden",
+            "title": "Der Alarmanlagen-Markt im Überblick",
+            "teaser": "Neukunden in Alarmanlagen zu gewinnen braucht mehr als eine Adressdatei: klares Profil, priorisierte Liste, durchdachter Erstkontakt…",
+            "tag": "Ratgeber"
+          },
+          {
+            "slug": "wie-finde-ich-altenpflege-kunden",
+            "title": "Der Altenpflege-Markt im Überblick",
+            "teaser": "Neukunden in Altenpflege zu gewinnen braucht mehr als eine Adressdatei: klares Profil, priorisierte Liste, durchdachter Erstkontakt…",
+            "tag": "Ratgeber"
+          },
+          {
+            "slug": "wie-finde-ich-ambulanter-pflegedienst-kunden",
+            "title": "B2B-Potenzial in der Branche Ambulanter Pflegedienst",
+            "teaser": "Neukunden in Ambulanter Pflegedienst zu gewinnen braucht mehr als eine Adressdatei: klares Profil, priorisierte Liste, durchdachter…",
+            "tag": "Ratgeber"
+          }
+        ]
+      },
+      {
+        "title": "Branche trifft Kanal",
+        "intro": "Konkrete Kombinationen aus Branche, Tool und Vorgehen — für den Alltag im Vertrieb.",
+        "articles": [
+          {
+            "slug": "adressliste-b2b-kaufen-abbruch",
+            "title": "Neukunden in Abbruch: Was Vertrieb wissen sollte",
+            "teaser": "Wer im Segment Abbruch neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert strukturierte…",
+            "tag": "Ratgeber"
+          },
+          {
+            "slug": "adressliste-b2b-kaufen-alarmanlagen",
+            "title": "Der Alarmanlagen-Markt im Überblick",
+            "teaser": "Wer im Segment Alarmanlagen neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert…",
+            "tag": "Ratgeber"
+          },
+          {
+            "slug": "adressliste-b2b-kaufen-altenpflege",
+            "title": "Guide: Altenpflege strukturiert ansprechen",
+            "teaser": "Wer im Segment Altenpflege neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert…",
+            "tag": "Ratgeber"
+          },
+          {
+            "slug": "adressliste-b2b-kaufen-ambulanter-pflegedienst",
+            "title": "Ambulanter Pflegedienst — Erreichbarkeit im Mittelstand",
+            "teaser": "Wer im Segment Ambulanter Pflegedienst neue Geschäftskunden gewinnt, konkurriert um Erreichbarkeit und Geschwindigkeit. LeadFactory liefert…",
+            "tag": "Ratgeber"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+LeadFactory DE · B2B Intelligence
+
+Hallo {{first_name}},
+
+schön, dass du da bist.
+
+Dein Workspace „{{company_name}}“ ist bereit. LeadFactory bündelt Discover, Leads, Sales und Outreach in einem Control Center — ohne Tool-Chaos.
+
+→ Jetzt einloggen: {{app_url}}
+
+Dein erster Tag in 4 Schritten:
+
+1. Home — KPIs & Agenda: Sieh auf einen Blick, was heute zählt.
+2. KI-Joystick — Geführte Playbooks für Outreach, Discovery und Import.
+3. Leads & Sales — Ordner, Export, Pipeline mit Antworten im Hub.
+4. Outreach — Kampagnen, Domains, mehrere Absender-Accounts.
+
+Tipp: Auf Home die Tour starten (Button „Tour“) — oder direkt mit dem Joystick „Outreach-Kampagne“ loslegen.
+
+Bis gleich,
+dein LeadFactory-Team
+
+{{app_url}}
